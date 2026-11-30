@@ -1622,5 +1622,45 @@
     "date": "2026-11-28",
     "slug": "2026-11-28-when-familiar-feels-like-safe",
     "reading_minutes": 3
+  },
+  {
+    "title": "When Help Is Easier to Ask For Than to Accept",
+    "summary": "Consider what happens in the small, sometimes awkward moment when someone says yes to a request for help.",
+    "topic": "Giving yourself time to get used to receiving the help you asked for in everyday recovery",
+    "category": "Self-compassion",
+    "paragraphs": [
+      "Asking for help can take up so much attention that what happens after the ask comes as a surprise. You think about whether the person has time, how much to explain, and how you’ll handle it if they’re busy. Then they say yes. You may feel relieved and suddenly want to tell them you’ve got it covered. There’s a moment worth noticing there, when the help you wanted becomes something you can actually receive.",
+      "In Came to Believe, a contributor to the Alcoholics Anonymous collection describes a shift in what they were able to do with love and compassion. They could offer it to other people, and being able to receive it came to matter even more to them. They place that change within their own experience of the Twelve Steps and a spiritual awakening. What stands out in their account is the attention they give to receiving. From inside the experience, it was a change they could recognize and name.",
+      "The index to Adult Children of Alcoholics / Dysfunctional Families makes room for a similar distinction in a much drier form. Under asking for help, it gives accepting help its own set of page references. An index offers a map of what a book covers, and that small choice gives readers a way to look up the part that happens after they speak. Set beside the personal account in Came to Believe, the entry raises an everyday question about recovery. How does it feel when a need you’ve named becomes something another person is willing to help with?",
+      "Suppose you ask a friend to pick you up for a gathering where you plan to skip drinking. They agree and ask what time to come by. You start typing that you can drive yourself after all. The prospect of seeing your friend at the curb feels more exposing than sending the original text did. Now someone will see that you meant the request, and you’ll have to walk out the door and get in the car. Even a welcome yes can bring a few awkward details into focus.",
+      "That impulse to take back the request deserves a little patience. Having someone make room for you in their plans can feel unfamiliar, especially if you’re used to being the one who sorts out the details. The awkwardness may be about being expected somewhere, being seen needing something, or having somebody go a few minutes out of their way. It can take a moment to tell which part is bothering you. There’s room for that moment before you decide what to do with the offer.",
+      "An ordinary yes also has an ordinary size. Your friend has agreed to a ride. Giving them a pickup time can be the whole reply, even if you have a lot of private feelings about sending it. The exchange has a clear shape that both people can understand. You asked for something specific, they answered, and now they need to know when to come by. You can still feel a little self-conscious when the car pulls up.",
+      "Looking back, it may be easier to remember the courage it took to ask. That was the part you rehearsed. The part that came afterward deserves a place in the account too. There was a moment when you could have hurried to make the favor unnecessary, and you gave yourself enough time to see whether you still wanted it. Sometimes that much time is what makes the difference between a yes you hear and a yes you can take in."
+    ],
+    "invitation": "If you’d like, think of a recent yes someone gave you and write one sentence about what you felt just after hearing it.",
+    "question": "What part of receiving a small favor feels most unfamiliar once someone has said yes?",
+    "sources": [
+      {
+        "book_id": 2,
+        "title": "Came to Believe",
+        "author": "Alcoholics Anonymous",
+        "isbn": "9780916856052",
+        "locator": "PDF page 111",
+        "quote": "but, more important, I could receive love and compassion.",
+        "context_sha256": "46d9ce91dd72976b232db6bc4a1c6aa797cb6573dd7c75af14561235a761c3f6"
+      },
+      {
+        "book_id": 6,
+        "title": "Adult Children of Alcoholics / Dysfunctional Families",
+        "author": "Adult Children of Alcoholics World Service Organization",
+        "isbn": "",
+        "locator": "EPUB section 95 (EPUB section 95)",
+        "quote": "301 , 420 ; accepting help: 145 , 346 , 435 , 455",
+        "context_sha256": "64dffbe6d0616276f258e67dd56d90ff60990d4f902c62e63c2629945f4fa96d"
+      }
+    ],
+    "date": "2026-11-30",
+    "slug": "2026-11-30-when-help-is-easier-to-ask-for-than-to-accept",
+    "reading_minutes": 3
   }
 ]
