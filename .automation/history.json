@@ -1662,5 +1662,45 @@
     "date": "2026-11-30",
     "slug": "2026-11-30-when-help-is-easier-to-ask-for-than-to-accept",
     "reading_minutes": 3
+  },
+  {
+    "title": "You Get a Say in the Ordinary Things",
+    "summary": "Having a say in an ordinary decision can be one of the quieter ways to feel included in recovery.",
+    "topic": "Making room for ordinary preferences and a voice in shared decisions during recovery",
+    "category": "Connection",
+    "paragraphs": [
+      "There’s a small difference between being invited to dinner and being asked what time works for you. Both can be kind. The second makes room for a piece of information only you have. In everyday recovery, being asked can feel unfamiliar, especially if you’ve gotten used to going along with a plan because someone was kind enough to include you. It can take a moment to realize the person asking really does want to hear when you get off work.",
+      "In The Recovery Book, Al J. Mooney describes recovery residences as places where people live together and practice the ordinary work of keeping a household going. Residents share chores and have one another nearby to talk through problems. There’s something worth lingering over in that combination. A person can be having a hard week and still know that the trash pickup moved to Friday. Their voice has a place in the household conversation because they live there and have a piece of the daily picture.",
+      "Adult Children of Alcoholics / Dysfunctional Families approaches trust from the perspective of teens growing up in homes where speaking freely may be difficult. The passage takes seriously how hard it can be to recognize someone trustworthy when people at home are unpredictable. It also pays attention to whether someone mocks others or pushes them to think a certain way. That detail gives us something concrete to consider about connection. How a person handles a simple preference can tell us a little about how much room they’re willing to make for us.",
+      "Mooney is describing shared life in a structured residence. The ACA passage is concerned with a young person’s freedom to choose whom to trust. Read together, they raise an everyday question about belonging. When people make plans that affect us, how much room is there for what we know about our own lives? The answer can show up in a conversation so ordinary that everyone moves on to what they’ll eat or who’s bringing the folding chairs.",
+      "Imagine a friend suggests a regular Sunday breakfast. Sunday mornings are the only time you have to yourself, and Wednesday evenings would fit better. It’s possible to appreciate the invitation and say what would work for you in the same breath. Your friend may have a Wednesday commitment of their own. You might settle on something less frequent. Even if the breakfast never gets scheduled, being able to talk about your actual week gives both of you a part in figuring out what’s possible.",
+      "Having a say can also mean needing a minute to find out what you think. Agreement may come out quickly when you’re glad somebody asked you along. The preference might arrive later, while you’re looking at the calendar or waiting for the bus. An ordinary plan is often still open to an ordinary revision. There’s room to come back to it once you know what you can make time for.",
+      "Sometimes the evidence that your input mattered is as small as a different time on the calendar. Sometimes the plan stays as it was, and you get to decide whether it fits. There’s dignity in being included in that decision. You’re a person with a week of your own, and the details of that week belong in the conversation."
+    ],
+    "invitation": "If you’d like, write one sentence about what would make an upcoming shared plan easier to fit into your week.",
+    "question": "Where in your week would you appreciate being asked what works for you?",
+    "sources": [
+      {
+        "book_id": 3,
+        "title": "The Recovery Book",
+        "author": "Al J. Mooney",
+        "isbn": "9780761183150",
+        "locator": "PDF page 299",
+        "quote": "Residents share the household chores, go to meetings",
+        "context_sha256": "a535e9de2397f4e8a1a77d45a997421eace5e3288c67f0c41997647d3ce5cd0e"
+      },
+      {
+        "book_id": 6,
+        "title": "Adult Children of Alcoholics / Dysfunctional Families",
+        "author": "Adult Children of Alcoholics World Service Organization",
+        "isbn": "",
+        "locator": "EPUB section 54 (EPUB section 54)",
+        "quote": "Avoid people who make fun\n\nof others or who pressure you to think like them.",
+        "context_sha256": "1c78def102fad644d25ee3f0c2a78445b7e871c19531dacf41aefd601b8cf9a0"
+      }
+    ],
+    "date": "2026-12-01",
+    "slug": "2026-12-01-you-get-a-say-in-the-ordinary-things",
+    "reading_minutes": 3
   }
 ]
