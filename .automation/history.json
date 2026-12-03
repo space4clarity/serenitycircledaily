@@ -1742,5 +1742,44 @@
     "date": "2026-12-02",
     "slug": "2026-12-02-good-news-can-leave-a-conversation-open",
     "reading_minutes": 3
+  },
+  {
+    "title": "When Someone Cares and Still Has to Think",
+    "summary": "A pause or a tentative answer can leave room for ordinary help when someone cares and is still working out what they can do.",
+    "topic": "Making room for uncertainty about how to help in everyday recovery conversations",
+    "category": "Connection",
+    "paragraphs": [
+      "When you tell someone that an evening feels hard, you may listen closely to the first thing they say back. A confident answer can feel reassuring. A pause can leave enough room for you to wonder whether you said too much. Sometimes that pause belongs to someone who took you seriously and is working out what they can offer. The uncertainty on their side can be awkward to sit with, especially if you were already uncertain about bringing it up.",
+      "In Alcoholics Anonymous’s Came to Believe, a contributor asks for help from a man whose earlier question about drinking had felt insulting. What stands out in the man’s answer is how modest it is. He says he will try, and he follows through by bringing the contributor to A.A. The contributor understands that encounter as an answer from God and sees ongoing fellowship as part of that answer. Within that spiritual account, there is a human exchange worth attending to. One person asks for something consequential, and the other answers with what he can honestly offer.",
+      "Sue Johnson’s Hold Me Tight approaches uncertainty from inside a marriage. Charlie is afraid that if he stays open to Kyoko’s distress, he may hear a need he has no idea how to meet. He has been trying to make their conversations more manageable by getting her to be reasonable. With Johnson’s help, he tells Kyoko how unsure and sad he feels and lets her hear how much their connection matters to him. At that moment, he still has things to learn about being with her when she is upset. She can now hear something about why it has been hard for him to stay present.",
+      "The A.A. contributor is asking another person to help him stop drinking, while Johnson is describing a couple trying to hear each other. In both passages, there is room for a person to care before they know how to handle everything the conversation brings up. That matters in everyday recovery because you may be talking to people who have little practice with these conversations. They may know how to spend an hour with you and still need a moment to understand why this particular hour matters.",
+      "Imagine telling a friend that you’re changing how much you drink and that the party you’re both attending feels complicated. Your friend goes quiet for a moment and says they’re trying to remember whether the host usually puts out anything alcohol-free. That may be a useful detail. You might also have been hoping for someone to sit with you on the porch for a while. The conversation can hold both pieces of information. Your friend’s first thought gives you something to respond to, and your response gives them a clearer idea of what you were trying to share.",
+      "It can feel tender to discover that someone needs time to think when you were hoping to feel understood right away. You get to take that feeling seriously, and you get to decide how much you want to say. There may still be room for a tentative answer to become something you can use. Often you learn more from what someone does with their uncertainty, whether they stay curious, make an offer they can keep, or ask you to say a little more, than from how quickly they find an answer."
+    ],
+    "invitation": "If you feel like it, recall one tentative offer of help and write a sentence about what, if anything, made it feel usable.",
+    "question": "What helps you tell when someone is taking a moment to think about how to be there with you?",
+    "sources": [
+      {
+        "book_id": 2,
+        "title": "Came to Believe",
+        "author": "Alcoholics Anonymous",
+        "isbn": "9780916856052",
+        "locator": "PDF page 25",
+        "quote": "He smiled and said that he would try to help me,",
+        "context_sha256": "b40d48aede1b6b3453ee139bd40b84b97d0df00df46dfa42dfedccad254ab7a8"
+      },
+      {
+        "book_id": 5,
+        "title": "Hold Me Tight: Seven Conversations for a Lifetime of Love",
+        "author": "Sue Johnson",
+        "isbn": "9780316031998",
+        "locator": "PDF page 129",
+        "quote": "But what I know how to do doesn’t work.",
+        "context_sha256": "d783637df733ea645fb17291f6a451ef5eb7593df74916cea4e96eef706af3f5"
+      }
+    ],
+    "date": "2026-12-03",
+    "slug": "2026-12-03-when-someone-cares-and-still-has-to-think",
+    "reading_minutes": 3
   }
 ]
