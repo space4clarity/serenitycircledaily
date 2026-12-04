@@ -1781,5 +1781,44 @@
     "date": "2026-12-03",
     "slug": "2026-12-03-when-someone-cares-and-still-has-to-think",
     "reading_minutes": 3
+  },
+  {
+    "title": "What Gets the Most Attention in the Room",
+    "summary": "What people keep coming back to in a conversation can help you decide where and how you want to take part.",
+    "topic": "Noticing what conversations give attention to when choosing how to take part in recovery support",
+    "category": "Everyday recovery",
+    "paragraphs": [
+      "You can feel welcomed in a room and still wish the conversation went somewhere else. People may remember your name, make space for you, and spend most of the evening on stories you would rather spend less time thinking about. When you are figuring out what support fits your recovery, the subjects a group keeps returning to can matter as much as the warmth of the welcome. Paying attention to both gives you a more complete picture of what it is like to be there.",
+      "In The Recovery Book, Al J. Mooney considers how people choose among twelve-step groups. He points out that a meeting devoted to the substance someone most wants to get away from can be a difficult place to listen if people talk about using it with nostalgia. He also sees some value in the discomfort of being around people whose example you admire. Those observations leave room for a distinction. It can feel awkward to hear someone speak honestly about something you are just beginning to face. It can also be tiring to sit through another evening of stories you have heard enough of.",
+      "Sue Johnson, writing about couples in Hold Me Tight, pays attention to what a conversation keeps making room for. In the exchange she describes, one partner presses for attention and the other signals distance. Johnson calls attention to the pattern while it is happening in front of her. The couple have a real disagreement about how they spend their evenings, and they also have a recurring way of talking that shapes what each person hears. Her account is about a relationship between two people. Mooney is considering where someone might go for peer support. Both perspectives give us a reason to notice where an exchange keeps going.",
+      "Imagine leaving a peer support gathering where a few people spent a long time telling funny stories about nights they barely remember. During a quieter part of the gathering, someone talked briefly about getting through the hours after work, when the day suddenly felt empty. That was the part you wanted to hear more about. You might go back because the people were kind and ask whether anyone else has much to say about those hours. You might also be curious about a different gathering where ordinary evenings already get more airtime.",
+      "What you wanted to hear more about is worth noticing even if you are unsure what to do with that information. It tells you something specific about the kind of company you were looking for that day. You may be sober, cutting back, or still deciding how you want to describe what you are doing. In any of those places, it can be easier to recognize a subject you wish someone had stayed with than to answer a broad question about whether you belong in a group.",
+      "A conversation can be generous in some ways and leave little room for a subject that matters to you. The people telling those stories may have their own good reasons for telling them. If there is an opening to bring up what interests you, taking it can be a small way to participate on your own terms. And if the talk keeps returning to the same place, you have something concrete to consider when deciding where to spend another evening."
+    ],
+    "invitation": "If you feel like it, jot down the subject you wished had gotten another five minutes in a recent conversation.",
+    "question": "What would you have liked to hear more about the last time you spent time with people who offered you support?",
+    "sources": [
+      {
+        "book_id": 3,
+        "title": "The Recovery Book",
+        "author": "Al J. Mooney",
+        "isbn": "9780761183150",
+        "locator": "PDF page 248",
+        "quote": "by hearing others at CA meetings romancing the drug.",
+        "context_sha256": "4d645f66c6bcd91931d83f3a1b692f1aaacc43ff5e523375454b40c66b94b489"
+      },
+      {
+        "book_id": 5,
+        "title": "Hold Me Tight: Seven Conversations for a Lifetime of Love",
+        "author": "Sue Johnson",
+        "isbn": "9780316031998",
+        "locator": "PDF page 113",
+        "quote": "I point out how the pattern is occurring right here.",
+        "context_sha256": "8a9ebaca18c5287d73270575fcef90988e02251b9b6d46a4d58961091b39753c"
+      }
+    ],
+    "date": "2026-12-04",
+    "slug": "2026-12-04-what-gets-the-most-attention-in-the-room",
+    "reading_minutes": 3
   }
 ]
