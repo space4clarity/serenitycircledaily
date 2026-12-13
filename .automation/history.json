@@ -1820,5 +1820,47 @@
     "date": "2026-12-04",
     "slug": "2026-12-04-what-gets-the-most-attention-in-the-room",
     "reading_minutes": 3
+  },
+  {
+    "title": "You Can Add a Postscript to Your Recovery Story",
+    "summary": "A story you told honestly about getting sober can have more to it when you look back a little later.",
+    "topic": "Allowing later recollections to become part of the story of how change began in recovery",
+    "category": "Everyday recovery",
+    "paragraphs": [
+      "There’s a particular pleasure in remembering something you’d almost forgotten about the beginning of a change. An ordinary detail comes back to you, and suddenly there’s a little more to the story you’ve been telling for years. You might even remember someone who had a hand in it and never knew.",
+      "In recovery, there are good reasons to have a short version of how you got here. There’s only so much time to speak when other people are waiting for a turn. A date is easy to remember and can mean a great deal to you. And some of the longer version may be yours to keep private.",
+      "Thomas Bien and Beverly Bien take an interest in what gets left out of those short accounts. In Mindful Recovery, they consider how people remember a seemingly sudden decision to quit. Looking further back, the authors find earlier experiences that contributed to the decision. Some of those experiences were difficult to recognize as significant while they were happening.",
+      "There’s a small detail about how a book gets written that seems worth borrowing here. In the notes to No Bad Parts, Richard C. Schwartz records later correspondence with two people, Sam and Ethan. He even gives the date of his exchange with Ethan. The notes leave the contents of those exchanges private. What we can see is that Schwartz gave information received later a place in the written record.",
+      "That little bit of bookkeeping offers a useful possibility for telling a personal story. We can leave the earlier account in place and add something to it. The Biens give us a reason to look back at the time leading up to a change. A postscript gives us somewhere to put what we find there, even when we’re unsure how much it mattered.",
+      "Imagine that you’ve always dated the beginning of your efforts to cut back on drinking to a Sunday morning conversation with your sister. Months later, while looking through old messages for a recipe, you come across a much earlier exchange. You’d asked her what she liked about spending Saturday mornings at the flea market. You remember being curious about what it would feel like to have plans you looked forward to keeping that early in the day.",
+      "Maybe that curiosity had something to do with the conversation you eventually had on Sunday. Maybe you just wanted to go to the flea market. There’s some tenderness in remembering that, even then, you had an idea of what you wanted to do with a free morning. You can include that much with confidence.",
+      "It can take patience to let a memory be that ordinary. Once we know how things turned out, it’s tempting to give every earlier event a job in getting us there. Some things we tried went nowhere. Some things we enjoyed were simply enjoyable. A fuller account can hold those loose ends, too.",
+      "You still get to celebrate the date you’ve circled on the calendar. You can tell the short version as often as it suits you. And somewhere in the longer telling, there’s room for a Saturday morning you wanted for yourself long before you knew what you’d be willing to change to have it."
+    ],
+    "invitation": "If you’d like, jot down one ordinary thing you remember wanting when you first began thinking about a change.",
+    "question": "What detail from those earlier days would you enjoy giving a little more space in your story?",
+    "sources": [
+      {
+        "book_id": 1,
+        "title": "Mindful Recovery: A Spiritual Path to Healing from Addiction",
+        "author": "Thomas Bien and Beverly Bien",
+        "isbn": "0471442615",
+        "locator": "PDF page 188",
+        "quote": "there were many preparatory events and subtle changes that led up to this point.",
+        "context_sha256": "1ec56cc8cfb441814dfd7dd6e704722039d8903273c4cbf72a44105a77dfad6d"
+      },
+      {
+        "book_id": 7,
+        "title": "No Bad Parts",
+        "author": "Richard C. Schwartz",
+        "isbn": "",
+        "locator": "NOTES (EPUB section 23)",
+        "quote": "Follow-up correspondence with Ethan by the author on June 26, 2020.",
+        "context_sha256": "5f3fdc6f4a86a883c3b4b32a1bfda5b12153d9b2d5b0950897e925136d1fa018"
+      }
+    ],
+    "date": "2026-12-13",
+    "slug": "2026-12-13-you-can-add-a-postscript-to-your-recovery-story",
+    "reading_minutes": 3
   }
 ]
