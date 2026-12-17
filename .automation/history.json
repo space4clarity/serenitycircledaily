@@ -1988,5 +1988,47 @@
     "date": "2026-12-16",
     "slug": "2026-12-16-kindness-can-count-even-when-you-feel-reluctant",
     "reading_minutes": 3
+  },
+  {
+    "title": "The Lean Times Don’t Leave You With a Bill",
+    "summary": "What do we owe a recovery community for the days when we had very little to give?",
+    "topic": "Letting past contributions stand without feeling obliged to make up the difference later",
+    "category": "Connection",
+    "paragraphs": [
+      "There’s a particular kind of arithmetic that can come with having a little more money, time, or energy than you used to have. You remember how often other people picked up the expense or stayed late while you headed home. Now that you have more to spare, you start figuring out how long it might take to get even.",
+      "It can feel good to remember who kept things going during a hard stretch. The tricky part comes when you look back at what you gave in those days and decide how much it was worth by what you can afford today.",
+      "In Adult Children of Alcoholics / Dysfunctional Families, a member writes about the pull to give extra money to the group long after a period of financial hardship. Back when money was scarce, even a small donation came at considerable personal expense. It also carried a meaning that would have been hard for anyone else in the room to guess. Giving a little money was one way this member could participate while trust in other people was still hard to come by.",
+      "There’s something especially tender about the urge to go back and make up the difference. By the member’s own account, that small contribution had already done something important. It had given the writer a share in a community they wanted to be part of. What was left unpaid?",
+      "A contributor to Alcoholics Anonymous’s Came to Believe offers another way to think about what counts as participation. At a first meeting, the writer heard an emphasis on taking action. That could sound like a tall order to someone arriving in despair. The writer understood it in terms of what was possible that day, beginning with attending the meeting and taking in what others had to say.",
+      "The writer in Came to Believe understands those early actions as part of a spiritual life that became clearer with time. The ACA member is also concerned with a practical question about how a fellowship pays its expenses while keeping responsibility in the hands of its members. What interests me in both accounts is how much we lose sight of when we judge an early contribution from the comfortable distance of a later day.",
+      "Imagine you’re looking at a sign-up sheet for a weekly sober get-together. For months you came straight from work and left in time to catch the last bus. Now you have a ride home, and you’d enjoy staying to clean up once in a while. Somewhere between picking up the pen and putting your name down, you remember all those evenings other people washed the coffee cups. Suddenly you’re considering every Thursday for the next three months.",
+      "The cups do need washing. It’s reasonable to take a look at how the work gets divided, especially if the same few people have been doing it for a long time. But the most useful information for filling out that sheet may be who’s available on Thursdays now. Last winter’s bus schedule was a good enough reason to leave when you did. Having a ride today doesn’t change that.",
+      "There’s a pleasure in getting to stay after everyone else has gone and getting to know the people who put the kitchen back together. You can choose a Thursday for the sake of that pleasure, or because someone could use a hand. You were part of the gathering on the evenings you had to run for the bus, too."
+    ],
+    "invitation": "If you’d like, bring to mind one thing you gave during a lean stretch and consider what it cost you at the time.",
+    "question": "What would you enjoy contributing to a group you care about if you felt caught up already?",
+    "sources": [
+      {
+        "book_id": 2,
+        "title": "Came to Believe",
+        "author": "Alcoholics Anonymous",
+        "isbn": "9780916856052",
+        "locator": "PDF page 72",
+        "quote": "For me, at that time, action consisted of simply showing up at an A.A. meeting",
+        "context_sha256": "1ead07b1c88dc6d59afff4ba5a29cef7eda816b17c0f4b7274beff2178e5462b"
+      },
+      {
+        "book_id": 6,
+        "title": "Adult Children of Alcoholics / Dysfunctional Families",
+        "author": "Adult Children of Alcoholics World Service Organization",
+        "isbn": "",
+        "locator": "EPUB section 62 (EPUB section 62)",
+        "quote": "Now I contend with the overwhelming desire to make up for those lean times.",
+        "context_sha256": "83b437b0c9cfa3a362e91c430bf3f5dfe7ebcf231f144c07026d46ed0637c0ad"
+      }
+    ],
+    "date": "2026-12-17",
+    "slug": "2026-12-17-the-lean-times-don-t-leave-you-with-a-bill",
+    "reading_minutes": 3
   }
 ]
