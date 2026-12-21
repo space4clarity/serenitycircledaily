@@ -2156,5 +2156,47 @@
     "date": "2026-12-20",
     "slug": "2026-12-20-what-would-make-it-easier-to-come-back",
     "reading_minutes": 3
+  },
+  {
+    "title": "It Can Take Time to Stop Keeping Track for Someone Else",
+    "summary": "When someone in recovery takes back a familiar responsibility, the person who used to keep track of it may still be doing quite a bit of work.",
+    "topic": "Giving the habit of keeping track for someone else a place in conversations about changing family roles in recovery",
+    "category": "Everyday recovery",
+    "paragraphs": [
+      "There’s a part of handing over a responsibility that can be hard to explain. You can give someone the calendar, show them where the paperwork goes, and leave the whole business in their capable hands. Then, halfway through lunch on a perfectly ordinary Thursday, you remember that something is due tomorrow. You still know the date. You still feel responsible for remembering it.",
+      "In a family where someone is getting sober or changing their drinking or drug use, there may be quite a few dates that two people now remember. One person is glad to be taking care of things again. The other has been looking forward to having less to do. It can come as a surprise to both of them how much work is still going on in the background.",
+      "In The Recovery Book, Al J. Mooney considers why a family might feel uneasy about a father coming home as he begins sobriety. Among the reasons he gives is a shift in family roles. Even a change people have wanted can unsettle the arrangements they’ve come to depend on. That observation deserves some attention down at the level of who remembers Thursday’s business on Wednesday afternoon.",
+      "Imagine that you and your partner have agreed you’ll take over paying the electric bill again. You’ve already paid it when your partner sends a reminder. You’re irritated enough to send back a curt reply. By dinner you learn that your partner spent part of the afternoon trying to remember whether the bill was due on Friday or the following Monday. They’d been hoping to get through a whole month without thinking about it.",
+      "There’s a particular disappointment in finding out that a job you were glad to give up still occupies your lunch break. And if you’re the one who paid the bill, it can be lonely to realize that the part you especially looked forward to, being left to handle it yourself, is still up for discussion. Both people did what they agreed to do about the electricity.",
+      "Sue Johnson writes in Hold Me Tight about how much a partner’s response during a disagreement can hurt. She also considers how fear of losing connection can come across as hostility. Even couples who’ve learned to recognize what’s happening between them can miss it in a heated moment. Johnson gives some weight to the practice it takes to understand an exchange that went badly.",
+      "That perspective leaves room for a conversation about what each person was hoping would feel different by now. The reminder may have sounded like a vote of no confidence. The short reply may have hurt someone who was already discouraged by how hard it was to let go of the job. Each person gets to say how much of that fits.",
+      "One useful distinction here is between remembering a due date and being responsible for doing something about it. People can agree about who will check the account, who will deal with a late notice, and whether either of them wants reminders. It’s considerably harder to agree on a date by which somebody will quit remembering.",
+      "Patience in this small corner of recovery might mean allowing a little awkwardness when the bill comes due again. The person who used to keep track may remember it right through lunch. They still get to put down the work of finding out whether it’s been paid, if that’s the arrangement both people want."
+    ],
+    "invitation": "If you like, jot down one thing you still find yourself keeping track of that someone else now handles.",
+    "question": "Which part of a responsibility you’ve handed over still takes up a little of your day?",
+    "sources": [
+      {
+        "book_id": 3,
+        "title": "The Recovery Book",
+        "author": "Al J. Mooney",
+        "isbn": "9780761183150",
+        "locator": "PDF page 861",
+        "quote": "the delicate balance of relationships in the family is likely to change.",
+        "context_sha256": "29753cd98b3e4512354da6483e4bf36136cf0f5acd8cb85c9b383c56e90efc92"
+      },
+      {
+        "book_id": 5,
+        "title": "Hold Me Tight: Seven Conversations for a Lifetime of Love",
+        "author": "Sue Johnson",
+        "isbn": "9780316031998",
+        "locator": "PDF page 112",
+        "quote": "Even with practice, couples won’t always be able to do this; the heat may be too high at certain times.",
+        "context_sha256": "4656d74b4bf856228b6dd21c7c12fd1cc2b781d975ed1a11bc80d477143e120e"
+      }
+    ],
+    "date": "2026-12-21",
+    "slug": "2026-12-21-it-can-take-time-to-stop-keeping-track-for-someone-else",
+    "reading_minutes": 3
   }
 ]
