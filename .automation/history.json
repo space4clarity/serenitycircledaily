@@ -2240,5 +2240,47 @@
     "date": "2026-12-22",
     "slug": "2026-12-22-what-your-coworkers-need-to-know-about-your-lunch-break",
     "reading_minutes": 3
+  },
+  {
+    "title": "What Gets Lost When We Pass Along Recovery Advice",
+    "summary": "The details that made a piece of recovery advice feel safe to hear may be worth passing along with it.",
+    "topic": "Preserving the personal context of a recovery suggestion when sharing it with someone else",
+    "category": "Everyday recovery",
+    "paragraphs": [
+      "A piece of recovery advice can get awfully short by the time it reaches the third or fourth person. What began as a long conversation about getting through a lonely weekend can end up sounding like a rule about how often to go out. Somewhere along the way, we’ve lost the part about being lonely. That was a pretty important part.",
+      "In Came to Believe, published by Alcoholics Anonymous, a man remembers what it meant to have members of A.A. come to see him in the hospital. Later, when he goes to visit a priest who also wants help with drinking, he’s unsure how to begin. The two eventually become friends. One detail worth lingering over is how the account describes what each man learned.",
+      "The storyteller leaves open the possibility that both men already knew some of what they came to understand through their friendship. Something about talking with this particular person gave each of them access to his own good sense. That possibility gets easy to overlook when we pass along a useful thing somebody said and leave out what it was like to be in their company.",
+      "There’s a related concern in the publisher’s note at the back of Richard C. Schwartz’s No Bad Parts. Sounds True describes wanting readers and listeners to get a sense of what it’s like to learn from a particular teacher, even when the teaching reaches them through a book or recording. It’s an ambition the publisher sets for its own work. It also raises an interesting question for anyone who shares ideas about recovery with friends.",
+      "How much of what made an idea useful can we carry into the telling? We can usually remember the suggestion itself. It takes a little more thought to recall how much the other person knew about our circumstances when they offered it, or how freely we could tell them which parts sounded like a terrible fit.",
+      "Imagine that a friend who’s cutting back on drinking is trying to decide what to do with a long Saturday afternoon. You remember hearing someone at a meeting describe spending Saturdays at the public library. The detail that stuck with you was the library. What mattered most to the speaker was having somewhere to go where they could be around people for hours without having to buy anything.",
+      "That last detail gives your friend quite a bit to work with. Money might be tight. A stretch of time in the company of strangers might sound lovely. Or the prospect of another afternoon without a real conversation might be exactly what’s bothering them. Now there’s room to talk about what they’d like Saturday to feel like.",
+      "There’s some care involved in deciding which details to carry forward, too. A person who spoke about a difficult time at a meeting deserves privacy. We can leave out identifying details and still be honest about the limited reach of an idea we picked up there. We can also say when we’ve forgotten why someone found it useful.",
+      "For some of us, a conversation about sobriety feels safest when we can hear how a suggestion came about. Knowing what someone was trying to make easier gives us a chance to recognize a need of our own. And sometimes the most useful thing we take home from a conversation about the library is the discovery that we’d really like someone to spend Saturday with."
+    ],
+    "invitation": "If you like, think of one recovery suggestion you remember and jot down what the person who shared it was hoping to make easier.",
+    "question": "What do you like to know about someone’s experience before you feel comfortable considering an idea that worked for them?",
+    "sources": [
+      {
+        "book_id": 2,
+        "title": "Came to Believe",
+        "author": "Alcoholics Anonymous",
+        "isbn": "9780916856052",
+        "locator": "PDF page 126",
+        "quote": "They learned much from each other.",
+        "context_sha256": "001c1743ad3f048ec74585fed6cc043fc15e30f04e95ac569255be4014423b24"
+      },
+      {
+        "book_id": 7,
+        "title": "No Bad Parts",
+        "author": "Richard C. Schwartz",
+        "isbn": "",
+        "locator": "ABOUT SOUNDS TRUE (EPUB section 25)",
+        "quote": "also embody the quality of a wisdom transmission.",
+        "context_sha256": "da398c4520fb7bd16f1d3100c0819af34e81544493bc3b55b791b40ba1b46385"
+      }
+    ],
+    "date": "2026-12-23",
+    "slug": "2026-12-23-what-gets-lost-when-we-pass-along-recovery-advice",
+    "reading_minutes": 3
   }
 ]
