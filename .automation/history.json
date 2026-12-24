@@ -2282,5 +2282,47 @@
     "date": "2026-12-23",
     "slug": "2026-12-23-what-gets-lost-when-we-pass-along-recovery-advice",
     "reading_minutes": 3
+  },
+  {
+    "title": "When You Miss Having Someone to Blame",
+    "summary": "It can be a little unsettling to discover how much comfort there was in having a ready explanation for a hard day.",
+    "topic": "Understanding the appeal of blame when the reasons for a difficult day in recovery are unclear",
+    "category": "Self-compassion",
+    "paragraphs": [
+      "There can be a little relief in deciding whose fault it is that you feel so lousy today. For one thing, you can quit wondering. You know where to direct your anger, and you have some idea of what would have to happen for the day to get better. Even blaming yourself can have a certain appeal if it means the solution is somewhere within your reach.",
+      "That appeal deserves some attention in recovery. It can be hard enough to spend an afternoon feeling irritable or lonely. Having no good explanation for why you feel that way adds a second discomfort. And if you’ve grown accustomed to having an explanation handy, you might be surprised by how much you miss it.",
+      "In The Recovery Book, Al J. Mooney describes the considerable effort families can put into figuring out who’s responsible for the trouble at home. What stands out is how readily the direction of blame can change. A person can be quite convinced of their own shortcomings and also have a long list of grievances against the person whose substance use has affected the family.",
+      "There’s an understandable wish tucked into some of that searching. If you could figure out exactly where you went wrong, you might get another chance to do it right. It’s a painful bargain to make with yourself. You take on an awful lot of responsibility in exchange for the possibility of having some influence over what happens next.",
+      "Imagine you’re cutting back on drinking, and it’s Sunday afternoon. You’ve been looking forward to a few hours to yourself. Now you’re restless, and you keep thinking about a friend who canceled lunch yesterday. By the time you put the laundry away, you’ve worked out how much better the whole weekend would have been if your friend had kept those plans.",
+      "You might have a perfectly good reason to be upset about lunch. What’s harder to know is how you would have felt this afternoon if you’d gone. There’s a small piece of kindness available here in admitting that you wish you knew. It would be lovely to have such a straightforward explanation for a day that’s been hard to enjoy.",
+      "A contributor to Adult Children of Alcoholics / Dysfunctional Families offers an interesting perspective on that wish for certainty. Writing about anonymity in ACA, the contributor describes giving compassion and humility some say in a group discussion, especially when the urge to steer other people gets strong. Part of what the writer values is being able to hear someone else out while retaining a voice of their own.",
+      "The writer is considering how to participate in a fellowship. There’s something worth borrowing for the private discussion that can go on for hours over a basket of laundry. Humility might mean giving up the claim to know how an afternoon would have turned out. Compassion might mean taking your disappointment about lunch just as seriously as you did when you were sure it explained everything.",
+      "You’re still free to tell your friend you were disappointed. You can also give some thought to what you’d enjoy doing with the hour before dinner. And if you find yourself going back over yesterday’s plans again, it’s worth remembering how much you were hoping an explanation could do for you. Wanting a little certainty on a rough afternoon is a pretty ordinary wish."
+    ],
+    "invitation": "If you’d like, jot down one thing you wish you knew about a difficult day, leaving the answer blank.",
+    "question": "What would feel a little easier today if you knew exactly why you were having a hard time?",
+    "sources": [
+      {
+        "book_id": 3,
+        "title": "The Recovery Book",
+        "author": "Al J. Mooney",
+        "isbn": "9780761183150",
+        "locator": "PDF page 803",
+        "quote": "Family members search their own psyches for an explanation.",
+        "context_sha256": "3b3690479f73c24e1199d55ec7aad384ef1ae71f7c3775d2a8bd8e51b0b89e55"
+      },
+      {
+        "book_id": 6,
+        "title": "Adult Children of Alcoholics / Dysfunctional Families",
+        "author": "Adult Children of Alcoholics World Service Organization",
+        "isbn": "",
+        "locator": "EPUB section 67 (EPUB section 67)",
+        "quote": "I can listen to others without discounting what they say, but I can also state my own opinion",
+        "context_sha256": "7c3df2366c14a0f73b17c4fe49524e7bc31ec08b89da9db3e55cdd6afa1c54ec"
+      }
+    ],
+    "date": "2026-12-24",
+    "slug": "2026-12-24-when-you-miss-having-someone-to-blame",
+    "reading_minutes": 3
   }
 ]
