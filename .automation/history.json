@@ -2324,5 +2324,47 @@
     "date": "2026-12-24",
     "slug": "2026-12-24-when-you-miss-having-someone-to-blame",
     "reading_minutes": 3
+  },
+  {
+    "title": "You Can Speak Honestly About a Group You Love",
+    "summary": "What happens when gratitude for a recovery community makes it hard to talk about an experience that troubled you?",
+    "topic": "Making room for honest accounts of difficult experiences in a recovery community you value",
+    "category": "Connection",
+    "paragraphs": [
+      "It can feel disloyal to tell someone about a difficult evening at a recovery meeting, especially if you spent the last six months telling them how much you love going. You know how easily one bad evening could become the only thing they remember about a place where people have been good to you. So you leave that part out.",
+      "There’s a particular loneliness in having plenty of people to tell about the good evenings and very few you’d trust with the rest. It can be especially hard to spot when you feel genuine affection for the people involved. Every good thing you’ve said about them is still true. You might even have a few more good things to add.",
+      "In Mindful Recovery, Thomas Bien and Beverly Bien give us a glimpse of how complicated a person’s relationship with a fellowship can be. A woman in their account finds enough support in AA to keep attending despite some differences with what she hears. Later, after she starts drinking again, her understanding of something she heard there figures into her thinking about whether she can stop.",
+      "The Biens give considerable attention to how she might understand her own actions afterward. There’s also a question worth lingering over about the company she keeps. Where could she talk freely about what she took away from those meetings and how she came to use it on a difficult day? That conversation could be important to her even if nobody remembers the original discussion quite the same way.",
+      "Adult Children of Alcoholics World Service Organization takes up a different kind of loyalty in its account of family silence. It describes younger generations hearing assurances about the goodness of their family while getting very little information about drinking in earlier generations. With so much left out of the family stories, they have trouble making sense of things they’ve noticed themselves.",
+      "A recovery fellowship and a family have different responsibilities to the people in them. What interests me here is how much can go unsaid once people feel responsible for keeping a good reputation intact. Even an accurate account of all the kindness in a community can leave someone wondering whether they’re the only person who had trouble there.",
+      "Imagine getting coffee with a friend who introduced you to a group you’ve grown fond of. Last week, several people laughed while you were talking about cutting back on drinking. You couldn’t tell what struck them as funny. Over coffee, you find yourself spending so long describing how warmly everyone greeted you afterward that you’re nearly ready to leave before you get around to mentioning the laughter.",
+      "A friend who loves that group might have a pretty good guess about what happened. There’s time for that guess. First, it would be good to have a little company with the part you know for sure. You were in the middle of talking about something personal, you heard laughter, and you spent the rest of the evening wondering what you’d missed.",
+      "There’s a difference between wanting to give people a fair hearing and feeling obliged to supply their defense every time you speak about your own experience. You get to be one of the people whose experience counts when you talk about a community you love. That includes the evenings when you went home with a question you’d still like to ask."
+    ],
+    "invitation": "If you’d like, think of someone who could hear a difficult detail about a place you value and still understand why you go back.",
+    "question": "What would you like a friend to understand about your affection for a group when you tell them about a hard evening there?",
+    "sources": [
+      {
+        "book_id": 1,
+        "title": "Mindful Recovery: A Spiritual Path to Healing from Addiction",
+        "author": "Thomas Bien and Beverly Bien",
+        "isbn": "0471442615",
+        "locator": "PDF page 98",
+        "quote": "Elizabeth could use this incident to support a negative life story.",
+        "context_sha256": "4d15f7a3430a78c44891be9df95addf5cc93bfc99bc33dc49b20c9ba6d64f572"
+      },
+      {
+        "book_id": 6,
+        "title": "Adult Children of Alcoholics / Dysfunctional Families",
+        "author": "Adult Children of Alcoholics World Service Organization",
+        "isbn": "",
+        "locator": "EPUB section 52 (EPUB section 52)",
+        "quote": "They lack information about family history.",
+        "context_sha256": "f04d84dbda17c55ca786da43db2dca64d88efecd67a0b4ac2d28be1b75d51c9b"
+      }
+    ],
+    "date": "2026-12-25",
+    "slug": "2026-12-25-you-can-speak-honestly-about-a-group-you-love",
+    "reading_minutes": 3
   }
 ]
