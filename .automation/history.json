@@ -2450,5 +2450,47 @@
     "date": "2026-12-27",
     "slug": "2026-12-27-some-of-the-help-we-need-is-a-community-decision",
     "reading_minutes": 3
+  },
+  {
+    "title": "What Was the Drink Doing on the Table Between Us?",
+    "summary": "When a shared drink used to signal that the workday was over, it may be worth asking how you and someone you love say hello now.",
+    "topic": "Recognizing the small signals of connection that can disappear when shared drinking habits change",
+    "category": "Everyday recovery",
+    "paragraphs": [
+      "There’s a particular pleasure in hearing someone put down what they’re doing because you’ve come home. For a little while, whatever they were busy with can wait. If the two of you used to have a drink together at the end of the day, it might be hard to remember exactly how you got each other’s attention before that.",
+      "Imagine that you’ve stopped drinking on weeknights. You and your partner used to take a couple of beers out to the back steps after work. These days you come home, change clothes and get supper going. Your partner keeps working on a project in the garage until the food is ready. By Wednesday you’re irritated that you’ve had to go out there three nights running to announce dinner.",
+      "There’s a perfectly good reason to talk about who’s making supper. There’s also something curious about how much you’d like your partner to come through that door while the potatoes are still cooking. You’d like to see a face light up a little at the sight of you. You miss getting a welcome home.",
+      "In Mindful Recovery, Thomas Bien and Beverly Bien describe how closely we can pay attention to a goal and still miss much of what’s going on around us. Their understanding of mindfulness includes a warmth toward the person doing the noticing. That warmth seems especially useful when you’re trying to make a change you care about and you’re surprised by how much you miss the old arrangement.",
+      "Keeping track of which evenings you drink may be important to you. It can take considerable attention all by itself. And a weeknight can look just the way you wanted it to on the calendar while feeling awfully lonely in the kitchen. You’re allowed to be curious about that loneliness even if you’re pleased with how the week is going.",
+      "Sue Johnson takes up a different part of this experience in Hold Me Tight. Writing about couples, she describes how partners respond to each other in ways that gradually shape what happens between them. She gives particular weight to the moments when one person makes an effort to connect and the other person answers.",
+      "On those back steps, the offer of a beer did a little work for both people. Whoever made the offer had a familiar way of asking for company. Whoever got up to join them had an equally familiar way of saying yes. Neither had to come right out and admit how eagerly they’d been looking forward to a few minutes together.",
+      "That’s an easy detail to overlook when deciding what to stock in the fridge. A different drink might suit you just fine. What’s less obvious is whether either of you knows that an offer to come sit outside still stands, especially if you were usually the one who brought out the beers and now you’re waiting to be asked.",
+      "It might feel a little tender to tell your partner that you liked being sought out at the end of the day. There’s a chance they’ll remember those evenings differently. Even so, there’s something useful in knowing which part of the evening you’d like to have again. You might be quite happy to leave the back steps to the mosquitoes if you had a little company while the potatoes cooked."
+    ],
+    "invitation": "If you’d like, jot down one small gesture that lets you know someone is glad you’re there.",
+    "question": "What’s a familiar way you’d enjoy being welcomed home these days?",
+    "sources": [
+      {
+        "book_id": 1,
+        "title": "Mindful Recovery: A Spiritual Path to Healing from Addiction",
+        "author": "Thomas Bien and Beverly Bien",
+        "isbn": "0471442615",
+        "locator": "PDF page 45",
+        "quote": "It is a warm, caring awareness.",
+        "context_sha256": "40b766dc9df44a4d6f35b351173f4164327582383c039d00704beb861d1d39cb"
+      },
+      {
+        "book_id": 5,
+        "title": "Hold Me Tight: Seven Conversations for a Lifetime of Love",
+        "author": "Sue Johnson",
+        "isbn": "9780316031998",
+        "locator": "PDF page 222",
+        "quote": "We pull each other into loops and spirals of connection and disconnection.",
+        "context_sha256": "972fb5b8b382e0278f290c002f0e87070aa7d16db38525b8871511b34bd63388"
+      }
+    ],
+    "date": "2026-12-28",
+    "slug": "2026-12-28-what-was-the-drink-doing-on-the-table-between-us",
+    "reading_minutes": 3
   }
 ]
