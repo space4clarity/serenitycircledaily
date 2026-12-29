@@ -2492,5 +2492,47 @@
     "date": "2026-12-28",
     "slug": "2026-12-28-what-was-the-drink-doing-on-the-table-between-us",
     "reading_minutes": 3
+  },
+  {
+    "title": "Some Things Are Worth Hearing Again",
+    "summary": "A familiar idea about recovery can mean something different once you have a little more experience to bring to it.",
+    "topic": "Giving yourself permission to revisit something you already understand about recovery",
+    "category": "Everyday recovery",
+    "paragraphs": [
+      "There’s a particular impatience that can come with hearing something useful for the second or third or fiftieth time. You know this already. You could probably explain it pretty well to somebody else. And yet here you are, glad to hear it again and a little embarrassed by how much you needed the reminder.",
+      "It’s easy to expect a good idea to be available whenever you have a use for it. Once you understand why it matters to you, remembering it at the grocery store on the way home from work seems like it ought to be the easy part. Quite a lot can happen between understanding something on a quiet morning and having occasion to use it on a busy afternoon.",
+      "In Came to Believe, published by Alcoholics Anonymous, a contributor describes reading the Twelve Steps and Traditions many times. The writer pays close attention to a moment of spiritual recognition that gives those words a deeply personal meaning. There’s also a lovely detail about the earlier readings. Even before that memorable moment, the writer understood a little more with each reading.",
+      "For this contributor, the words eventually spoke to a belief in God and a sense of purpose in helping other alcoholics. Readers who understand recovery differently may still recognize the experience of going back to familiar words. By the time you read them again, you’ve had another day of living with the very thing they describe. You bring a little more to the reading, too.",
+      "In Hold Me Tight, Sue Johnson writes about what becomes available to a couple when they revisit particular experiences they’ve had together. One partner, Marion, knows that Steve sometimes needs her to tell him what’s going on before he can figure out how to respond. That knowledge can be hard to come by in the middle of feeling hurt that he hasn’t figured it out himself.",
+      "What Marion remembers is Steve explaining his difficulty to her. There’s a difference between knowing in general that people have trouble guessing what others need and remembering a conversation with the particular person you wish would take a good guess today. Johnson’s interest is in how partners come to understand what they can expect from each other. Her account also gives us a way to think about why a familiar idea might be worth another look in recovery.",
+      "Suppose you’re cutting back on drinking and you’ve heard plenty of times that it helps to have something you like to drink in the fridge. You’ve even passed that suggestion along. Then one evening you get home late, open the fridge and remember how much you enjoyed having a cold ginger beer while you made supper last week. You’d bought a single bottle. It hadn’t occurred to you until this minute that you might like to keep a few on hand.",
+      "There’s a small pleasure in getting that specific. Now you know which drink you liked, when you enjoyed it and how many you’d like to buy. You could have understood the suggestion perfectly well a month ago without knowing any of those things.",
+      "Some days a familiar reading or conversation will feel thoroughly familiar all the way through. You’re free to put it down or change the subject. And on a day when you’d welcome another look, you can go straight back to the part you know by heart. You don’t have to find something new in it to have a good reason for being there."
+    ],
+    "invitation": "If you’d like, jot down one ordinary detail you’d add today to a piece of recovery advice you’ve known for a while.",
+    "question": "What’s something you understand a little differently now that you’ve had a chance to live with it?",
+    "sources": [
+      {
+        "book_id": 2,
+        "title": "Came to Believe",
+        "author": "Alcoholics Anonymous",
+        "isbn": "9780916856052",
+        "locator": "PDF page 75",
+        "quote": "reading them over, with a little better understanding each time.",
+        "context_sha256": "e1388cdb78723189395daf0c4cdb494fa2161585c625f7b1654640c5dfe44146"
+      },
+      {
+        "book_id": 5,
+        "title": "Hold Me Tight: Seven Conversations for a Lifetime of Love",
+        "author": "Sue Johnson",
+        "isbn": "9780316031998",
+        "locator": "PDF page 195",
+        "quote": "he doesn’t know what to do unless I help him out and confide in him.",
+        "context_sha256": "45218b74aeb18dddc9aa992d2fc13fa99c4d8215dec3de8a372b03719ae00dc6"
+      }
+    ],
+    "date": "2026-12-29",
+    "slug": "2026-12-29-some-things-are-worth-hearing-again",
+    "reading_minutes": 3
   }
 ]
