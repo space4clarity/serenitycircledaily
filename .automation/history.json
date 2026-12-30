@@ -2534,5 +2534,47 @@
     "date": "2026-12-29",
     "slug": "2026-12-29-some-things-are-worth-hearing-again",
     "reading_minutes": 3
+  },
+  {
+    "title": "How Much of a Say Does a Partner Get in Your Recovery?",
+    "summary": "A partner may have a real stake in a recovery decision even when the decision is yours to make.",
+    "topic": "Distinguishing a partner’s say in shared plans from authority over personal recovery choices",
+    "category": "Relationships",
+    "paragraphs": [
+      "Some decisions in recovery belong to one person and take up space on two people’s calendars. That can make for a confusing conversation at home. You may be ready to talk about what a change will mean for the two of you and find that, somewhere along the way, you’ve started making a case for why you should be allowed to make it.",
+      "In The Recovery Book, Al J. Mooney encourages people getting serious about a relationship to look closely at where their ways of living might clash. He includes attitudes toward alcohol and drugs alongside money, work, and family. He also asks readers to consider what they’re counting on a romance to provide that might belong in their recovery. There’s a useful distinction here about who takes responsibility for what.",
+      "Sue Johnson brings a different concern to the conversation in Hold Me Tight. She pays attention to how much can be at stake emotionally when someone tries to get a partner’s attention. Underneath an angry remark there may be a wish for reassurance that a loved one still gives the relationship a place of importance. Johnson takes that wish seriously, including how risky it can feel to say it out loud.",
+      "Put those concerns together and there’s a tricky bit of ground to cover. A person can have good reason to want a say in what happens next. It’s worth getting clear about which part of the decision the two of you share.",
+      "Imagine you’ve found a recovery group you’d like to attend on Saturday mornings. Saturday is also the one morning you and your partner usually have breakfast together before you head off to separate shifts. You’ve already decided to go when you mention it over dinner. Your partner is hurt that you settled the matter without talking it over first.",
+      "It might take a while to hear what your partner particularly liked about breakfast. For an hour each week, you both stayed at the table long after you’d finished eating. Lately it’s been the only time either of you has had much to say beyond the day’s arrangements. Finding out over dinner that those mornings are ending might leave your partner wondering how much you enjoyed them, too.",
+      "You can say what you’ll miss about those breakfasts and still choose the group. And if you’d been counting on each other to keep that hour free, there’s a piece of the decision you can own. You changed a standing plan without giving your partner much of a chance to weigh in on what would become of your time together.",
+      "That’s a fairly specific thing to acknowledge. It leaves you free to use your own judgment about whether the group suits you. It also gives your partner a genuine say in whether getting up early on Sunday holds any appeal at all. A replacement hour picked out by one person could leave the other with much the same hurt.",
+      "The distinction matters whether you’re sober, cutting back, or still figuring out what kind of support you want. Having someone close enough to care how you spend your Saturday mornings can be lovely. Part of taking that closeness seriously is knowing which decisions you’re inviting them to make with you."
+    ],
+    "invitation": "If you’d like, jot down one part of a recent recovery decision that you’d welcome a partner’s input on.",
+    "question": "When a choice about your recovery affects time you share with someone, what would you like the two of you to decide together?",
+    "sources": [
+      {
+        "book_id": 3,
+        "title": "The Recovery Book",
+        "author": "Al J. Mooney",
+        "isbn": "9780761183150",
+        "locator": "PDF page 623",
+        "quote": "see if you can come to an accommodation.",
+        "context_sha256": "5de3b0e6852c600ba4701319f770c930a528b9bc20de2e5c1c666587c7f42cd3"
+      },
+      {
+        "book_id": 5,
+        "title": "Hold Me Tight: Seven Conversations for a Lifetime of Love",
+        "author": "Sue Johnson",
+        "isbn": "9780316031998",
+        "locator": "PDF page 52",
+        "quote": "To know that I come first, even if just for moments.",
+        "context_sha256": "09dade1f621fc6ca392abec5c6b6add1de44d9e6a822fb199be31d806a4e109b"
+      }
+    ],
+    "date": "2026-12-30",
+    "slug": "2026-12-30-how-much-of-a-say-does-a-partner-get-in-your-recovery",
+    "reading_minutes": 3
   }
 ]
