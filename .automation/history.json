@@ -2576,5 +2576,47 @@
     "date": "2026-12-30",
     "slug": "2026-12-30-how-much-of-a-say-does-a-partner-get-in-your-recovery",
     "reading_minutes": 3
+  },
+  {
+    "title": "What Did You Give Your Phone Number For?",
+    "summary": "A small detail about how a recovery group uses a contact list can tell you something about what safety means to you.",
+    "topic": "Recognizing the limits of permission when personal information is shared for a particular purpose in recovery",
+    "category": "Everyday recovery",
+    "paragraphs": [
+      "There’s a difference between being comfortable giving someone your phone number and being comfortable getting a call from them. A lot depends on what you understood the number was for. In a recovery community where people make a point of reaching out to one another, that little distinction can get lost surprisingly easily.",
+      "Imagine you put your name and number on a sheet so a volunteer can arrange rides to a weekly recovery meeting. You’re glad to get a text on Tuesday about where to meet the driver. On Friday evening, another volunteer calls to see how you’re doing with your drinking. Somewhere along the way, the sheet for rides became a list of people who might appreciate a check-in.",
+      "You might enjoy talking to the person who called. You might even welcome another call next Friday. There’s still something worth asking about how your number got from one volunteer to the other. You knew what you were agreeing to on Tuesday. It would have been nice to have a choice about Friday, too.",
+      "In Mindful Recovery, Thomas Bien and Beverly Bien write about the privacy of a personal journal. One observation in particular carries beyond the subject of writing. The possibility of someone else reading an entry can influence what a person puts on the page in the first place. The reader need never actually open the book to have a say in what gets written.",
+      "That observation has a practical bearing on the ride sheet. Once you know your number might circulate, the next time you need a lift you have a second decision to make. How willing are you to hear from other people about your recovery this week? It seems a lot to have to weigh just to get across town.",
+      "The Adult Children of Alcoholics World Service Organization takes up a different concern in its discussion of how the fellowship runs. It gives people doing service work the authority they need to carry out their responsibilities and calls for clear limits on that authority. The organization also describes those responsibilities as belonging ultimately to the fellowship, even while particular people take them on.",
+      "That’s a useful way to think about the person holding the clipboard. Arranging rides gives a volunteer a good reason to know who needs a lift and how to reach them. Deciding who might like some company over the weekend is a separate undertaking. Even when the same generous person does both jobs, it matters which one they were doing when you handed over your number.",
+      "The Biens put considerable emphasis on what the writer can do to protect a journal. With a shared list, much of the work of protecting privacy belongs to the people who have it in their hands. They can say who will see the information, keep it available only to those people and ask before putting it to another use. A newcomer has very little say in any of that once the sheet goes around the room.",
+      "One detail worth noticing about a place where you spend time in recovery is how easy it is to say yes to just the ride. On a Friday when you’d love to hear a friendly voice, you may want your number on both lists. There’s a particular comfort in knowing how it got there."
+    ],
+    "invitation": "If you like, think of one place you’ve left your contact information and name the kind of contact you had in mind at the time.",
+    "question": "What would you like to know about a recovery group’s phone list before adding your name?",
+    "sources": [
+      {
+        "book_id": 1,
+        "title": "Mindful Recovery: A Spiritual Path to Healing from Addiction",
+        "author": "Thomas Bien and Beverly Bien",
+        "isbn": "0471442615",
+        "locator": "PDF page 86",
+        "quote": "If your journal is not private, you will be aware of that fact when you write,",
+        "context_sha256": "0750dda60b583dffc7f93751a413bbe972d397d81fc96cdb9cd1e41de10bd6ac"
+      },
+      {
+        "book_id": 6,
+        "title": "Adult Children of Alcoholics / Dysfunctional Families",
+        "author": "Adult Children of Alcoholics World Service Organization",
+        "isbn": "",
+        "locator": "EPUB section 83 (EPUB section 83)",
+        "quote": "Every service responsibility should be matched by an equal service authority",
+        "context_sha256": "321bc722fe1daf2498a53da8faf8aa0374bac8b0540184760d7e1f55dd14729e"
+      }
+    ],
+    "date": "2026-12-31",
+    "slug": "2026-12-31-what-did-you-give-your-phone-number-for",
+    "reading_minutes": 3
   }
 ]
