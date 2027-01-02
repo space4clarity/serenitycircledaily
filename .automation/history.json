@@ -2659,5 +2659,47 @@
     "date": "2027-01-01",
     "slug": "2027-01-01-when-you-envy-someone-in-your-recovery-circle",
     "reading_minutes": 3
+  },
+  {
+    "title": "What It Costs to Join In",
+    "summary": "A reflection on the quiet pressure to spend money to feel like part of a recovery circle, and what people can offer each other for free.",
+    "topic": "Separating the cost of joining in socially from the value of what someone brings to a recovery community",
+    "category": "Connection",
+    "paragraphs": [
+      "Imagine you’ve been going to a recovery meeting for a few weeks. Afterward, several people walk over to a diner. You like them, and you’d love to stick around for the part of the evening when everybody gets a little more talkative. You also know exactly how much money you have until Friday. Even coffee and a tip would take a good chunk of it.",
+      "There’s a particular awkwardness in doing that arithmetic while somebody holds the door for you. You have a few seconds to decide how much of your financial life you want to discuss on the sidewalk. And you may wonder how well you’ll ever get to know these people if you keep heading home just when they’re getting acquainted.",
+      "In The Recovery Book, Al J. Mooney brings up money in a discussion of the belongings people can bring into an inpatient facility. Among the reasons he gives for limiting personal possessions is a concern that visible differences in what people own can divide them into groups according to what they can afford.",
+      "That’s a striking detail because the people arriving at the facility already have something important in common. They’ve come looking for help with addiction. Mooney’s observation leaves room for an uncomfortable possibility. Even among people who understand a good deal about one another’s struggles, money can still have a say in who feels at home with whom.",
+      "The fellowship behind Adult Children of Alcoholics / Dysfunctional Families approaches belonging through the service members give each other. In its account of spiritual recovery, the fellowship describes how hearing about a small success can encourage someone who’s having a hard time. Simply telling the group about something that went a little better can be a way of helping another member.",
+      "There’s something generous in that understanding of service. It gives people who are still finding their way a chance to recognize that they already have something worth sharing. Whether you’re working toward sobriety or trying to reduce the harm of your drinking or drug use, you may know something about getting through an ordinary afternoon that someone else would be glad to hear.",
+      "Still, being told that your experience matters during a meeting can feel a little hollow if you regularly miss out on the friendships taking shape afterward. A chance to laugh together or learn somebody’s dog’s name has a value of its own. It makes sense to want that part of belonging, too.",
+      "One thing worth considering is how often spending money becomes the usual way a circle of friends enjoys each other’s company. A diner can be a lovely place to spend an hour. When it’s the only place people think to go, the person with the tightest budget gets left with the delicate job of suggesting a change or explaining why.",
+      "Anyone in the circle can be the first to suggest taking a walk together after the meeting. That leaves a little more privacy for whoever needs it. And the person who was counting the days until payday gets to make an ordinary social decision about whether they feel like going for a walk."
+    ],
+    "invitation": "If you’d like, think of one place you enjoy spending time with someone where neither of you has to buy anything.",
+    "question": "What part of getting to know people in recovery would you most like to have available for free?",
+    "sources": [
+      {
+        "book_id": 3,
+        "title": "The Recovery Book",
+        "author": "Al J. Mooney",
+        "isbn": "9780761183150",
+        "locator": "PDF page 189",
+        "quote": "some facilities limit possessions to prevent a patient-environment split",
+        "context_sha256": "5fab35fa826f814d3bf9b51bc9c4dc8824d45c9b11d58c8eaf58b686d36b71db"
+      },
+      {
+        "book_id": 6,
+        "title": "Adult Children of Alcoholics / Dysfunctional Families",
+        "author": "Adult Children of Alcoholics World Service Organization",
+        "isbn": "",
+        "locator": "EPUB section 44 (EPUB section 44)",
+        "quote": "When we share even our smallest triumph or success in a meeting, we encourage one another",
+        "context_sha256": "2b7afc7058045ed25885039370026dc2394a139df20c7833cb32d75063f45252"
+      }
+    ],
+    "date": "2027-01-02",
+    "slug": "2027-01-02-what-it-costs-to-join-in",
+    "reading_minutes": 3
   }
 ]
